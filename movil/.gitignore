@@ -1,0 +1,25 @@
+# Web/PWA dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+.cache/
+
+# Local environment and editor/runtime files
+.env
+.env.*
+!.env.example
+*.local
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
